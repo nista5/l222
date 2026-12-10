@@ -38,7 +38,7 @@ jobs:
           test -s l222_Playlist.m3u8
 
           echo "Both files generated successfully."
-          ls -lh l222_Channels.json LZTV_Playlist.m3u8
+          ls -lh l222_Channels.json l222_Playlist.m3u8
 
       - name: Commit updated JSON and M3U8
         run: |
