@@ -30,7 +30,7 @@ jobs:
           python-version: "3.11"
 
       - name: Run channel sync
-        run: python lztv_channel_sync.py
+        run: python l222_channel_sync.py
 
       - name: Verify both output files
         run: |
