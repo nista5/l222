@@ -85,7 +85,7 @@ def fetch_api():
     request = urllib.request.Request(
         API_URL,
         headers={
-            "User-Agent": "LZTV-Channel-Sync/1.0",
+            "User-Agent": "l222-Channel-Sync/1.0",
             "Accept": "application/json",
         }
     )
@@ -109,8 +109,8 @@ def load_old_referers():
     Preserve manually configured channel-level Referer values.
 
     Priority:
-    1. Existing LZTV_Channels.json
-    2. LZTV_Converted_Referer_Fixed.json
+    1. Existing l222_Channels.json
+    2. l222_Converted_Referer_Fixed.json
     """
 
     referers = {}
@@ -285,7 +285,7 @@ def main():
         )
 
     output = {
-        "playlist_name": "LiveZone TV",
+        "playlist_name": "l222",
         "channels": channels,
     }
 
