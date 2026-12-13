@@ -8,7 +8,7 @@
       "tabs": [
         {
           "name": "Main Stream",
-          "url": "http://dvltv.cc:80/live/Bellal22/Bellal222/454.ts"
+          "url": "http://103.114.11.37:8081/Colors-bangla-cinema/index.m3u8?token=sbox"
         }
       ],
       "autoPlayBackup": true
@@ -20,7 +20,7 @@
       "tabs": [
         {
           "name": "Main Stream",
-          "url": "http://dvltv.cc:80/live/Bellal22/Bellal222/453.ts"
+          "url": "http://103.114.11.37:8081/Colors-bangla/index.m3u8?token=sbox"
         }
       ],
       "autoPlayBackup": true
@@ -486,7 +486,7 @@
       "tabs": [
         {
           "name": "Main Stream",
-          "url": "http://dvltv.cc:80/live/Bellal22/Bellal222/393.ts"
+          "url": "https://tvsen6.aynaott.com/LeUAsthsyhhsrerytik/index.m3u8"
         }
       ],
       "autoPlayBackup": true
@@ -498,7 +498,7 @@
       "tabs": [
         {
           "name": "Main Stream",
-          "url": "https://drk6xq0vhn.gpcdn.net/hls/asian_tv.m3u8"
+          "url": "https://tvsen6.aynaott.com/pKb5kxftjhdfhxdfh/index.m3u8"
         }
       ],
       "autoPlayBackup": true
@@ -510,7 +510,7 @@
       "tabs": [
         {
           "name": "Main Stream",
-          "url": "http://dvltv.cc:80/live/Bellal22/Bellal222/24589.ts"
+          "url": "https://tvsen5.aynaott.com/xftyxmxymnmyumytu/index.m3u8"
         }
       ],
       "autoPlayBackup": true
@@ -522,7 +522,7 @@
       "tabs": [
         {
           "name": "Main Stream",
-          "url": "http://dvltv.cc:80/live/Bellal22/Bellal222/362.ts"
+          "url": "https://tvsen6.aynaott.com/da6WMXAksrtyhsysry/index.m3u8"
         }
       ],
       "autoPlayBackup": true
@@ -534,7 +534,7 @@
       "tabs": [
         {
           "name": "Main Stream",
-          "url": "https://toffee.sm-monirul-islam-rs.workers.dev/bangla_tv/index.m3u8"
+          "url": "https://tvsen6.aynaott.com/serrhsrhnhnmm5LsyD4t/index.m3u8"
         }
       ],
       "autoPlayBackup": true
@@ -546,7 +546,7 @@
       "tabs": [
         {
           "name": "Main Stream",
-          "url": "http://dvltv.cc:80/live/Bellal22/Bellal222/368.ts"
+          "url": "https://tvsen5.aynaott.com/tgUzrtunsdrhnsn/index.m3u8"
         }
       ],
       "autoPlayBackup": true
@@ -558,7 +558,7 @@
       "tabs": [
         {
           "name": "Main Stream",
-          "url": "https://toffee.sm-monirul-islam-rs.workers.dev/bijoy_tv/index.m3u8"
+          "url": "https://tvsen6.aynaott.com/N8Xfbsdhsdhsdhb/index.m3u8"
         }
       ],
       "autoPlayBackup": true
@@ -570,7 +570,7 @@
       "tabs": [
         {
           "name": "Main Stream",
-          "url": "http://dvltv.cc:80/live/Bellal22/Bellal222/384.ts"
+          "url": "https://tvsen6.aynaott.com/cvnhkyoetRtWZM57/index.m3u8"
         }
       ],
       "autoPlayBackup": true
@@ -582,7 +582,7 @@
       "tabs": [
         {
           "name": "Main Stream",
-          "url": "http://dvltv.cc:80/live/Bellal22/Bellal222/188373.ts"
+          "url": "https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/index.m3u8"
         }
       ],
       "autoPlayBackup": true
@@ -654,7 +654,7 @@
       "tabs": [
         {
           "name": "Main Stream",
-          "url": "http://dvltv.cc:80/live/Bellal22/Bellal222/16883.ts"
+          "url": "https://tvsen6.aynaott.com/pF66Tkzxfnunutnusu/index.m3u8"
         }
       ],
       "autoPlayBackup": true
@@ -678,7 +678,7 @@
       "tabs": [
         {
           "name": "Main Stream",
-          "url": "http://dvltv.cc:80/live/Bellal22/Bellal222/4712.ts"
+          "url": "https://tvsen6.aynaott.com/ryFkXfhmcgjfhfhfnf/index.m3u8"
         }
       ],
       "autoPlayBackup": true
@@ -732,18 +732,6 @@
       "autoPlayBackup": true
     },
     {
-      "name": "Ekushe TV",
-      "logo": "https://i.postimg.cc/L6R2F0jj/20250529-105209.png",
-      "group": "Bangla",
-      "tabs": [
-        {
-          "name": "Main Stream",
-          "url": "http://dvltv.cc:80/live/Bellal22/Bellal222/378.ts"
-        }
-      ],
-      "autoPlayBackup": true
-    },
-    {
       "name": "Enter TV",
       "logo": "https://i.postimg.cc/g06jByt1/entertv.jpg",
       "group": "Bangla",
@@ -763,6 +751,18 @@
         {
           "name": "Main Stream",
           "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8"
+        }
+      ],
+      "autoPlayBackup": true
+    },
+    {
+      "name": "Global TV",
+      "logo": "https://i.postimg.cc/SRL4zWbX/20250529-105303.png",
+      "group": "Bangla",
+      "tabs": [
+        {
+          "name": "Main Stream",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/global_tv_hd.m3u8"
         }
       ],
       "autoPlayBackup": true
@@ -870,7 +870,7 @@
       "tabs": [
         {
           "name": "Main Stream",
-          "url": "http://dvltv.cc:80/live/Bellal22/Bellal222/16935.ts"
+          "url": "https://tvsen6.aynaott.com/XMpHxfjhxdhxjh/index.m3u8"
         }
       ],
       "autoPlayBackup": true
@@ -882,7 +882,7 @@
       "tabs": [
         {
           "name": "Main Stream",
-          "url": "http://dvltv.cc:80/live/Bellal22/Bellal222/369.ts"
+          "url": "https://tvsen5.aynaott.com/xV4jEfdbtundrhurntd/index.m3u8"
         }
       ],
       "autoPlayBackup": true
@@ -894,7 +894,7 @@
       "tabs": [
         {
           "name": "Main Stream",
-          "url": "https://box.bbaria.net:8083/Nagorik_TV/index.m3u8"
+          "url": "http://dvltv.cc:80/live/Bellal22/Bellal222/955.ts"
         }
       ],
       "autoPlayBackup": true
@@ -918,7 +918,7 @@
       "tabs": [
         {
           "name": "Main Stream",
-          "url": "http://dvltv.cc:80/live/Bellal22/Bellal222/16884.ts"
+          "url": "https://tvsen6.aynaott.com/dsrhshRnsfmjsfj/index.m3u8"
         }
       ],
       "autoPlayBackup": true
@@ -930,7 +930,7 @@
       "tabs": [
         {
           "name": "Main Stream",
-          "url": "https://toffee.sm-monirul-islam-rs.workers.dev/nexus_tv/index.m3u8"
+          "url": "https://tvsen6.aynaott.com/xdfhdjhfjjxxdxfjfgj/index.m3u8"
         }
       ],
       "autoPlayBackup": true
@@ -966,7 +966,7 @@
       "tabs": [
         {
           "name": "Main Stream",
-          "url": "https://nkafmbewiff.gpcdn.net/tile_3/master.m3u8"
+          "url": "https://tvsen6.aynaott.com/rELXJLYUFGULIKBHBkdu/index.m3u8"
         }
       ],
       "autoPlayBackup": true
@@ -978,7 +978,7 @@
       "tabs": [
         {
           "name": "Main Stream",
-          "url": "https://toffee.sm-monirul-islam-rs.workers.dev/somoy_tv/index.m3u8"
+          "url": "https://tvsen5.aynaott.com/somoytv/tracks-v1a1/mono.m3u8"
         }
       ],
       "autoPlayBackup": true
