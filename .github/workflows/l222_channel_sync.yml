@@ -3,11 +3,9 @@ name: l222 Channel Auto Sync
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "*/10 * * * *"
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: l222-channel-sync
@@ -19,38 +17,89 @@ jobs:
     timeout-minutes: 5
 
     steps:
-      - name: Checkout repository
+      # 1. Checkout Private Repository
+      - name: Checkout Private Repository
         uses: actions/checkout@v4
         with:
+          repository: nista5/L222-private
+          token: ${{ secrets.PRIVATE_SYNC_TOKEN }}
+          path: private-source
+          persist-credentials: true
           fetch-depth: 0
 
+      # 2. Setup Python
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
 
-      - name: Run channel sync
-        run: python l222_channel_sync.py
-
-      - name: Verify both output files
+      # 3. Check Private Script
+      - name: Check Private Script
         run: |
+          test -f private-source/l222_channel_sync.py
+          echo "Private Python script found."
+
+      # 4. Run Channel Sync
+      - name: Run Channel Sync
+        working-directory: private-source
+        run: |
+          python l222_channel_sync.py
+
+      # 5. Verify JSON and M3U8
+      - name: Verify output files
+        working-directory: private-source
+        run: |
+          set -e
+
           test -s l222_Channels.json
           test -s l222_Playlist.m3u8
 
-          echo "Both files generated successfully."
+          python -c "
+          import json
+
+          with open('l222_Channels.json', encoding='utf-8') as f:
+              data = json.load(f)
+
+          if not isinstance(data.get('channels'), list):
+              raise ValueError('Invalid channels format')
+
+          if not data['channels']:
+              raise ValueError('No channels found')
+
+          print('JSON validation successful')
+          print('Total channels:', len(data['channels']))
+          "
+
+          grep -q '^#EXTM3U' l222_Playlist.m3u8
+
+          echo "Both output files verified."
           ls -lh l222_Channels.json l222_Playlist.m3u8
 
-      - name: Commit updated JSON and M3U8
+      # 6. Git Configuration
+      - name: Git config
+        working-directory: private-source
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add -f l222_Channels.json
-          git add -f l222_Playlist.m3u8
+      # 7. Commit and Push to Private Repository
+      - name: Commit Private JSON and M3U8
+        working-directory: private-source
+        run: |
+          set -e
+
+          git add l222_Channels.json
+          git add l222_Playlist.m3u8
 
           if git diff --cached --quiet; then
             echo "No file content changes detected."
-          else
-            git commit -m "Auto update LiveZoneTV channels"
-            git push origin HEAD:${GITHUB_REF_NAME}
+            exit 0
           fi
+
+          git commit -m "Auto update LiveZoneTV channels"
+
+          git pull --rebase origin main
+
+          git push origin HEAD:main
+
+          echo "Private channel files updated successfully."
